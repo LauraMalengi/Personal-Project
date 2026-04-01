@@ -1,0 +1,368 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+nav{
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(Img/navbar.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 10px 5%; 
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav h1{
+    font-size: 28px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+    padding: 10px;
+}
+
+nav ul li:hover{
+    cursor: pointer;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+nav ul li a:hover{
+    color: #FFD700;
+}
+
+.nav-left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+   /* HOME PAGE — VIDEO HERO */
+  
+ 
+.video-background{
+    position:relative;
+    width:100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.video-background video{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -2;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+}
+
+
+.video-background::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: -1;
+}
+
+.drop-text {
+    animation: dropIn 1.5s ease-out forwards;
+    opacity: 0;
+    transform: translateY(-50px); 
+}
+
+@keyframes dropIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);   
+    }
+}
+
+.content{
+    color: white;
+    z-index: 1;
+}
+
+
+.drop-textbutton{
+    margin-top: 15px;
+    padding: 12px 25px;
+    border: 1.rem;
+    background: blue;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/*  ABOUT & CONTACT PAGE*/
+
+.about-page {
+    padding-top: 80px;
+}
+ 
+/* About section */
+.about-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 70px 8%;
+    background: #fff;
+    flex-wrap: wrap;
+}
+ 
+.about-text {
+    max-width: 550px;
+}
+ 
+.about-text h1 {
+    font-size: 34px;
+    color: #1a1a2e;
+    margin-bottom: 20px;
+}
+ 
+.about-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 15px;
+}
+ 
+.about-image .placeholder-img {
+    font-size: 120px;
+    background: #f0f5ff;
+    border-radius: 50%;
+    width: 180px;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid #1565C0;
+}
+ 
+
+.team-section {
+    padding: 70px 5%;
+    text-align: center;
+}
+ 
+.team-section h2 {
+    font-size: 28px;
+    color: #1a1a2e;
+    margin-bottom: 40px;
+}
+ 
+.team-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+ 
+.team-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px 25px;
+    width: 200px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s;
+}
+ 
+.team-card:hover {
+    transform: translateY(-5px);
+}
+ 
+.team-avatar {
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+ 
+.team-card h3 {
+    font-size: 17px;
+    color: #1a1a2e;
+    margin-bottom: 5px;
+}
+ 
+.team-card p {
+    font-size: 13px;
+    color: #888;
+}
+ 
+/* Contact section */
+.contact-section {
+    padding: 70px 5%;
+    background: #fff;
+    max-width: 750px;
+    margin: 0 auto;
+}
+ 
+.contact-section h2 {
+    font-size: 28px;
+    color: #1a1a2e;
+    text-align: center;
+    margin-bottom: 10px;
+}
+ 
+.contact-intro {
+    text-align: center;
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+ 
+.contact-form {
+    background: #f4f6f9;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+ 
+.contact-details {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+ 
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    color: #555;
+}
+ 
+.contact-item span {
+    font-size: 22px;
+}
+
+.contactusbutton{
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1.1rem;
+}
+
+/*SURVEY*/
+
+form {
+    background: rgba(255, 255, 255, 0.9); /* White with slight transparency */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    max-width: 500px;
+    width: 90%;
+    overflow-y: auto;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    margin-right: 50px;
+    margin-left: 50px;
+    padding: 4px;
+    color:white;
+    background-color: #1a1a2e;
+    box-shadow:white 0 5px 15px;
+}
+
+input[type="text"], input[type="number"], textarea {
+    width: 70%;
+    padding: 8px;
+    margin: 10px 0;
+    box-sizing: border-box; 
+    border: 1px solid #ccc;
+    border-radius: 20px; 
+}
+
+.surveybutton{
+    margin-top: 15px;
+    padding: 12px 25px;
+    border: 1.rem;
+    background: blue;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Dashboard  */
+.dashboard{
+    padding-top: 50px;
+}
+.D1{
+   font-size:xx-large;
+   color:gray;
+}
+
+table {
+  width: 60%;
+  border-collapse: collapse; 
+}
+
+th, td {
+  border: 3px solid #ddd;
+  padding: 8px;
+  text-align: left;
+  color: beige;
+}
+
+tr:nth-child(even) {
+  background-color:#1a1a2e; 
+}
+
+th:hover {
+  background-color: #ddd;
+}
+
+footer{
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(Img/navbar.png);
+    background-repeat: no-repeat;
+    padding:30px;
+    text-align: center;
+     background-size: cover;
+     color: white ;
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Survey</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="Img/logo.png" type="image/x-icon">
+</head>
+<body>
+    <!-- NAVBAR -->
+     <nav class="nav">
+        <div class="nav-left">
+     <img src="Img/logo.png" alt="logo" width="70" height="50">
+        <h1>Student Survey</h1>
+        </div>
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="SurveyFormPage.html">Survey Page</a></li>
+        <li><a href="Dashboard(TablePage).html">Dashboard</a></li>
+        <li><a href="AboutAndContactUs.html">About and Contact Us</a></li>
+        </ul>
+     </nav>
+
+     <main class="survey">
+      <div class="video-background">
+    <video autoplay muted loop playsinline>
+        <source src="Img/WhatsApp Video 2026-03-29 at 22.57.56.mp4" type="video/mp4">
+    </video>
+
+  <fieldset>
+    <legend>Student Information</legend>
+    <label for="student-name">Student Name: </label>
+    <input type="text" name="student-name" id="student-name" required placeholder="E.g., Jane Mark"/>
+    <br>
+    <label for="Risidale">Student School: </label>
+    <input type="text" name="Risidale" id="Risidale" required placeholder="E.g., Risidale"/>
+    <br>
+    <label for="grade">Student Grade: </label>
+    <input type="number" name="grade" id="grade" required placeholder="E.g., 10"/>
+</fieldset>
+
+<fieldset>
+    <legend>Questions to Ask Students</legend>
+    <p>Do you feel the school provides adequate support <br>and resources for you?</p>
+    <input id="Yes" type="radio" name="support" value="Yes" checked/>
+    <label for="Yes">Yes</label>
+    <input id="No" type="radio" name="support" value="No"/>
+    <label for="No">No</label>
+    <br><br>
+
+    <label for="motivation">What motivates you to learn more?</label><br>
+    <textarea name="motivation" id="motivation" cols="30" rows="3"></textarea><br>
+
+    <label for="supported">When do you feel most supported at school?</label><br>
+    <textarea name="supported" id="supported" cols="30" rows="3"></textarea> 
+    
+    <p>How to Improve School Performance?</p>
+    <label><input type="radio" name="improvement" value="habits" checked> Building Consistent Study Habits.</label><br>
+    <label><input type="radio" name="improvement" value="participation"> Encouraging Active Participation.</label><br>
+    <label><input type="radio" name="improvement" value="tools"> Access to Modern Learning Tools.</label><br>
+    <label><input type="radio" name="improvement" value="home"> Creating a Supportive Home Environment.</label><br>
+    
+    <button class="surveybutton" type="submit">Submit</button>
+</fieldset>
+     </main>
+      <footer>
+        <p>Email: studentsurvey@email.com <br>
+                Call: +27 11 000 0000 <br>
+            Address: Johannesburg, South Africa
+            &copy; 2026 Student Survey. All rights reserved.</p>
+    </footer>
+</body>
+</html>
